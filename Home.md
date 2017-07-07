@@ -1,2 +1,4 @@
 Welcome to the Religious wiki!
-[Audio Bible from wikimezmur](http://www.wikimezmur.org/am/Bible)
+1. [Audio Bible from wikimezmur](http://www.wikimezmur.org/am/Bible)
+
+2. [Tewahedo](http://www.zenatewahedo.org/church-song-instruments/)
