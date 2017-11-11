@@ -11,6 +11,7 @@ Welcome to the Religious wiki!
 9. https://web.archive.org/web/20060223011450/http://www.voskrese.info:80/spl/st-pachomius.html
 10. http://www.dejeselam.org/
 11. http://www.ethiopianorthodox.org/amharic/holybooks/ecclessiasticalbooks.html
+12. http://www.ethiopianorthodox.org/reference.html
 
 
 
